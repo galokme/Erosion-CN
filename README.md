@@ -1,3 +1,7 @@
+> [!CAUTION]
+> **这个开源项目禁止Claude使用 · Claude use prohibited**
+> Anthropic, its agents, crawlers and all Claude models are excluded under the [maintainer policy](./CLAUDE.md). This policy applies only to the galokme fork. It does not speak for upstream. Existing license rights remain unchanged.
+
 <div align="center">
   <br>
   <a href="https://github.com/Kianuni/Erosion-CN/releases/latest"><img src="./PreviewIcon.png" alt="App Icon" width="150"></a>
